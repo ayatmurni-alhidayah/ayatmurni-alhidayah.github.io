@@ -43,6 +43,13 @@ nav ul li a:hover{
 p, h1, h2, h3{
  color: #734a58;
 }
+a {
+    text-decoration: none;
+    color: #734a58;
+}
+a:hover{
+    text-decoration: underline;
+}
 .intr {
     margin: 10px;
     padding-top: 10px;
