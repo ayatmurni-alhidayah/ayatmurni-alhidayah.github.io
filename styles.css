@@ -82,20 +82,36 @@ main {
   width: 100%;
   height: auto;
   display: block;
+  user-select: none;
+  -webkit-user-drag: none;
 }
-.hero-title {
+.herocontent {
     position: absolute;
     top: 30%;
     left: 50%;
     transform: translate(-50%, -50%);
+    text-align: center;
+    margin: 20px 0 0 0;
+}
+.hero-title {
+    /*position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);*/
     color: white;
+    font-size: clamp(24px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 0;
 }
 .hero-text {
-    position: absolute;
-    top: 35%;
+    /*position: absolute;
+    top: 37%;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);*/
     color: white;
+    font-size: clamp(14px, 2vw, 20px);
+    line-height: 1.4;
+    margin: 8px 0 8px 0;
 }
 .butt {
     position: absolute;
@@ -107,6 +123,24 @@ main {
     cursor: pointer;
     text-decoration: none;
     animation: bounce 2s infinite;
+}
+@media (max-width: 1025px) {
+    .butt {
+        font-size: 1.5rem;
+        top: 50%;
+    }
+}
+@media (max-width: 580px) {
+    .butt {
+        font-size: 1.5rem;
+        top: 60%;
+    }
+}
+@media (max-width: 379px) {
+    .butt {
+        font-size: 1.5rem;
+        top: 70%;
+    }
 }
 .butt:hover {
     color: #ffffff;
@@ -167,6 +201,6 @@ hr {
   }
   .intr, .visi-misi {
     width: 100%;
-    margin: 10px 0;
+    margin: 0px;
   }
 }
