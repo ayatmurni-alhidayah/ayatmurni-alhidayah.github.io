@@ -12,11 +12,20 @@
    </head>
 <body>
    <nav>
-      <ul>
+
+      <ul class="sidebar">
+         <li onclick=hideSidebar()><a href="#" class="x"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26px" width="26px" fill="#734a58"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
          <li><a href="#main1">Sekilas</a></li>
          <li><a href="#intr">Laporan</a></li>
          <li><a href="#intr">Gallery</a></li>
          <li><a href="#intr">Hubungi Kami</a></li>
+      </ul>
+      <ul>
+         <li class="navcont"><a href="#main1">Sekilas</a></li>
+         <li class="navcont"><a href="#intr">Laporan</a></li>
+         <li class="navcont"><a href="#intr">Gallery</a></li>
+         <li class="navcont"><a href="#intr">Hubungi Kami</a></li>
+         <li onclick=showSidebar()><a href="#" class="burger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26px" width="26px" fill="#734a58"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
       </ul>
    </nav>
    <section id="hero" class="hero">
@@ -28,6 +37,7 @@
          </div>
          <a href="#main1" class="butt">▼</a>
       </div>
+   </section>
 <main id="main1" class="main">
    <container class="container">
    <section id="intr" class="intr">
@@ -55,4 +65,17 @@ Kejujuran menjadi nilai yang dijunjung di Masjid Jami Al-Hidayah. Melalui pengel
       <p style="color:rgb(92, 104, 129)">designed and coded by <a href="https://mychieknows.nekoweb.org/" style="color: rgb(69, 99, 156);">gastri</a></p>
    </center>
 </footer>
+<script>
+   function showSidebar() {
+      var sidebar = document.querySelector('.sidebar');
+      sidebar.style.display = 'flex'
+   }
+   function hideSidebar() {
+      var sidebar = document.querySelector('.sidebar');
+      sidebar.style.display = 'none'
+   }
+   document.querySelectorAll('.sidebar a').forEach(link => {
+    link.addEventListener('click', hideSidebar);
+});
+</script>
 </body>
