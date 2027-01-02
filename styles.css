@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 html {
   scroll-behavior: smooth;
 }
 body {
     background-color: #eceef1;
-    font-family: Cantarell, cursive;
+    font-family: Inter, cursive;
     margin: 0;
     padding: 0;
 }
@@ -38,6 +38,38 @@ nav ul li a {
 nav ul li a:hover {
     color: #96a0b6;
     text-decoration: underline;
+}
+.dropdownbtn {
+    top:1px;
+    position: relative;
+    color: #734a58;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+    transition: color 0.3s ease-out, letter-spacing 0.7s ease-out;
+    padding: 0;
+}
+.dropdownbtn:hover {
+    color: #96a0b6;
+    text-decoration: underline;
+    letter-spacing: 0.2rem;
+}
+.dropdown {
+    z-index: 2000;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 160px;
+    padding: 12px 16px;
+    box-shadow: 0 4px 10px rgba(13, 35, 83, 0.2);
+    z-index: 2001;
+}
+.dropdown:hover .dropdown-content, .dropdowncontent:focus-within .dropdown-content {
+    display: block;
 }
 .x {
     position: absolute;
@@ -75,6 +107,12 @@ nav ul li a:hover {
   }
   .burger {
     display: block;
+  }
+  .dropdownbtn {
+    display: none;
+  }
+  .dropdown-content {
+    display: none;
   }
 }
 p, h1, h2, h3{
